@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>كرة القدم</title>
+
+    <link rel="stylesheet" href="style.css">
+       <style>
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Tahoma, Arial, sans-serif;
+    background-color: #f3f6f3;
+    color: #172b22;
+    line-height: 1.85;
+}
+
+header {
+    background-color: #064e32;
+    color: #ffffff;
+    text-align: center;
+    padding: 32px 15px;
+    border-bottom: 4px solid #0b7a4e;
+}
+
+nav {
+    background-color: #053623;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 12px;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+}
+.container {
+    max-width: 960px;
+    margin: auto;
+    padding: 25px 16px;
+}
+
+section {
+    margin-bottom: 35px;
+}
+
+.section-title {
+    color: #064e32;
+    font-size: 23px;
+    margin-bottom: 15px;
+    border-right: 4px solid #064e32;
+    padding-right: 10px;
+}
+
+.hero-image {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 16px;
+}
+
+
+
+.card {
+    background-color: #ffffff;
+    padding: 18px 20px;
+    border-radius: 10px;
+    border: 1px solid #dce6e0;
+    margin-bottom: 14px;
+}
+
+.card h3 {
+    color: #064e32;
+    margin-bottom: 6px;
+}
+.clubs {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 15px;
+}
+
+.club {
+    background-color: #ffffff;
+    border: 1px solid #dce6e0;
+    border-radius: 10px;
+    padding: 18px;
+    text-align: center;
+}
+
+.club-tag {
+    display: inline-block;
+    background-color: #e6f4ec;
+    color: #064e32;
+    font-weight: bold;
+    font-size: 13px;
+    padding: 4px 10px;
+    border-radius: 6px;
+    margin-bottom: 8px;
+}
+       .video-wrapper {
+    position: relative;
+    width: 100%;
+    padding-bottom: 56.25%;
+    height: 0;
+    overflow: hidden;
+    border-radius: 8px;
+}
+
+.video-wrapper iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+.facts {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 14px;
+}
+
+.fact {
+    background-color: #ffffff;
+    border: 1px solid #dce6e0;
+    border-top: 4px solid #064e32;
+    border-radius: 10px;
+    text-align: center;
+    padding: 16px 12px;
+}
+
+.fact strong {
+    display: block;
+    font-size: 28px;
+    color: #064e32;
+}
+
+footer {
+    background-color: #053623;
+    color: #ffffff;
+    text-align: center;
+    padding: 22px 15px;
+    margin-top: 30px;
+}
+
+footer strong {
+    color: #9ce8be;
+}
+       </style> 
+           
+       
+</head>
+
+<body>
+    <header>
+        <h1>كرة القدم</h1>
+        <p>معلومات مختصرة عن تاريخ اللعبة و بطولاتها و انديتها</p>
+    </header>
+
+<nav>
+    <a href="#history">تاريخ كرة القدم</a>
+    <a href="#worldcup">كأس العالم</a>
+    <a href="#clubs">الأندية</a>
+    <a href="#video">فيديو</a>
+    <a href="#facts">معلومات سريعة</a>
+</nav>
+<div class="container">
+
+    <section id="history">
+        <h2 class="section-title">تاريخ كرة القدم</h2>
+
+        <img class="hero-image" src="https://images.unsplash.com/photo-1522778119026-d647f0596c20?auto=format&fit=crop&w=1200&q=85" alt="ملعب كرة قدم">
+
+        <div class="card">
+            <h3>كيف بدأت اللعبة؟</h3>
+            <p>عرفت شعوب قديمة ألعاباً تعتمد على ركل الكرة، لكن كرة القدم الحديثة بدأت في إنجلترا خلال القرن التاسع عشر، وفي عام 1863 تأسس الاتحاد الإنجليزي لكرة القدم ووضعت قواعد لتنظيم اللعب.</p>
+        </div>
+
+        <div class="card">
+            <h3>انتشار اللعبة</h3>
+            <p>انتشرت كرة القدم في دول كثيرة حول العالم وأصبحت لها أندية وبطولات. وفي عام 1904 تأسس الاتحاد الدولي لكرة القدم (فيفا)، ثم أقيمت أول بطولة لكأس العالم عام 1930 في الأوروغواي.</p>
+        </div>
+    </section>
+
+</div>
+<section id="worldcup">
+        <h2 class="section-title">كأس العالم لكرة القدم</h2>
+        <div class="card">
+            <h3>أبرز بطولة للمنتخبات</h3>
+            <p>تقام بطولة كأس العالم للمنتخبات بإشراف الاتحاد الدولي لكرة القدم (فيفا) كل أربع سنوات، وتتنافس فيها منتخبات من مختلف القارات بعد خوض التصفيات.</p>
+            <h3 style="margin-top: 12px;">كأس العالم 2026</h3>
+            <p>تستضيف الولايات المتحدة وكندا والمكسيك بطولة كأس العالم 2026، وهي أول نسخة يشارك فيها 48 منتخباً.</p>
+        </div>
+    </section>
+
+    <section id="clubs">
+        <h2 class="section-title">أندية عالمية مشهورة</h2>
+        <div class="clubs">
+            <div class="club">
+                <span class="club-tag">إسبانيا</span>
+                <h3>ريال مدريد</h3>
+                <p>نادي إسباني معروف بتاريخه الطويل وتحقيقه لعدد كبير من البطولات الأوروبية.</p>
+            </div>
+            <div class="club">
+                <span class="club-tag">إسبانيا</span>
+                <h3>برشلونة</h3>
+                <p>نادي إسباني يشتهر بأسلوب يعتمد على الاستحواذ وتبادل التمريرات داخل الملعب.</p>
+            </div>
+            <div class="club">
+                <span class="club-tag">إنجلترا</span>
+                <h3>مانشستر سيتي</h3>
+                <p>نادي إنجليزي حقق عدة ألقاب محلية وقارية في السنوات الأخيرة.</p>
+            </div>
+        </div>
+    </section>
+<section id="video">
+        <h2 class="section-title">فيديو عن كرة القدم</h2>
+        <div class="card">
+            <div class="video-wrapper">
+                <iframe src="https://www.youtube.com/embed/oAlPpQXpZ2A" title="فيديو عن كرة القدم" allowfullscreen></iframe>
+            </div>
+        </div>
+    </section>
+
+    <section id="facts">
+        <h2 class="section-title">معلومات سريعة</h2>
+        <div class="facts">
+            <div class="fact"><strong>11</strong> لاعب في كل فريق</div>
+            <div class="fact"><strong>90</strong> دقيقة للوقت الأصلي</div>
+            <div class="fact"><strong>2</strong> شوطان في المباراة</div>
+            <div class="fact"><strong>1</strong> كرة يتنافس عليها الفريقان</div>
+        </div>
+    </section>
+
+</div> <!-- نهاية container -->
+
+<footer>
+    <p>مشروع عن كرة القدم</p>
+    <p>إعداد الطالب: <strong>عبدالعزيز مشهور الحربي</strong></p>
+</footer>
+
+</body>
+</html>
